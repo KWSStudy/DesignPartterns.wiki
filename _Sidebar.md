@@ -1,16 +1,16 @@
 #####진행현황
-- [ ] 옵저버 패턴 (이돈일)
-- [ ] 데코레이터 패턴 (이지훈)
-- [ ] 팩토리 패턴 (노휘겸)
-- [ ] [싱글턴 패턴 (박민규)](https://github.com/KWSStudy/DesignPartterns/wiki/%EC%8B%B1%EA%B8%80%ED%84%B4-%ED%8C%A8%ED%84%B4)
-- [ ] 커맨드 패턴 (이돈일)
-- [ ] 어댑터 패턴과 퍼사드 패턴 (이지훈)
-- [ ] 템플릿 메소드 패턴 (박민규)
-- [ ] 이터레이터와 컴포지트 패턴 (이돈일)
-- [ ] 스테이트 패턴 (노휘겸)
-- [ ] 프록시 패턴(박민규)
-- [ ] 컴파운드 패턴(이돈일)
-- [ ] 나머지 패턴 (이지훈)
+- [ ] [옵저버 패턴 (이돈일)](https://github.com/KWSStudy/DesignPartterns/wiki/옵저버 패턴)
+- [ ] [데코레이터 패턴 (이지훈)](https://github.com/KWSStudy/DesignPartterns/wiki/데코레이터 패턴)
+- [ ] [팩토리 패턴 (노휘겸)](https://github.com/KWSStudy/DesignPartterns/wiki/팩토리 패턴)
+- [ ] [싱글턴 패턴 (박민규)](https://github.com/KWSStudy/DesignPartterns/wiki/싱글턴 패턴)
+- [ ] [커맨드 패턴 (이돈일)](https://github.com/KWSStudy/DesignPartterns/wiki/커맨드 패턴)
+- [ ] [어댑터 패턴과 퍼사드 패턴 (이지훈)](https://github.com/KWSStudy/DesignPartterns/wiki/어댑터 패턴과 퍼사드 패턴)
+- [ ] [템플릿 메소드 패턴 (박민규)](https://github.com/KWSStudy/DesignPartterns/wiki/템플릿 메소드 패턴)
+- [ ] [이터레이터와 컴포지트 패턴 (이돈일)](https://github.com/KWSStudy/DesignPartterns/wiki/이터레이터와 컴포지트 패턴)
+- [ ] [스테이트 패턴 (노휘겸)](https://github.com/KWSStudy/DesignPartterns/wiki/스테이트 패턴)
+- [ ] [프록시 패턴(박민규)](https://github.com/KWSStudy/DesignPartterns/wiki/프록시 패턴)
+- [ ] [컴파운드 패턴(이돈일)](https://github.com/KWSStudy/DesignPartterns/wiki/컴파운드 패턴)
+- [ ] [나머지 패턴 (이지훈)](https://github.com/KWSStudy/DesignPartterns/wiki/나머지 패턴)
 
 ---------------------------------
 
