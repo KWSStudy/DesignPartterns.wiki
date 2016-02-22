@@ -1,3 +1,7 @@
+#####개요
+- [디자인 패턴이란?](https://ko.wikipedia.org/wiki/%EB%94%94%EC%9E%90%EC%9D%B8_%ED%8C%A8%ED%84%B4_(%EC%B1%85))
+
+-------------------------------
 #####진행현황
 - [ ] [옵저버 패턴 (이돈일)](https://github.com/KWSStudy/DesignPartterns/wiki/옵저버 패턴)
 - [ ] [데코레이터 패턴 (이지훈)](https://github.com/KWSStudy/DesignPartterns/wiki/데코레이터 패턴)
