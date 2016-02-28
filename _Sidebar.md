@@ -3,8 +3,8 @@
 
 -------------------------------
 #####진행현황
-- [ ] [옵저버 패턴 (이돈일)](https://github.com/KWSStudy/DesignPartterns/wiki/옵저버 패턴)
-- [ ] [데코레이터 패턴 (이지훈)](https://github.com/KWSStudy/DesignPartterns/wiki/데코레이터 패턴)
+- [x] [옵저버 패턴 (이돈일)](https://github.com/KWSStudy/DesignPartterns/wiki/옵저버 패턴)
+- [x] [데코레이터 패턴 (이지훈)](https://github.com/KWSStudy/DesignPartterns/wiki/데코레이터 패턴)
 - [ ] [팩토리 패턴 (노휘겸)](https://github.com/KWSStudy/DesignPartterns/wiki/팩토리 패턴)
 - [ ] [싱글턴 패턴 (박민규)](https://github.com/KWSStudy/DesignPartterns/wiki/싱글턴 패턴)
 - [ ] [커맨드 패턴 (이돈일)](https://github.com/KWSStudy/DesignPartterns/wiki/커맨드 패턴)
