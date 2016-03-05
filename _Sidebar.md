@@ -3,7 +3,7 @@
 
 -------------------------------
 #####진행현황
-- [ ] [스트래티지 패턴 (박민규)](https://github.com/KWSStudy/DesignPartterns/wiki/스트래티지 패턴)
+- [x] [스트래티지 패턴 (박민규)](https://github.com/KWSStudy/DesignPartterns/wiki/스트래티지 패턴)
 - [x] [옵저버 패턴 (이돈일)](https://github.com/KWSStudy/DesignPartterns/wiki/옵저버 패턴)
 - [x] [데코레이터 패턴 (이지훈)](https://github.com/KWSStudy/DesignPartterns/wiki/데코레이터 패턴)
 - [ ] [팩토리 패턴 (노휘겸)](https://github.com/KWSStudy/DesignPartterns/wiki/팩토리 패턴)
