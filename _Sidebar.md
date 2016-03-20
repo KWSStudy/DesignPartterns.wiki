@@ -11,7 +11,7 @@
 - [x] [커맨드 패턴 (이돈일)](https://github.com/KWSStudy/DesignPartterns/wiki/커맨드 패턴)
 - [x] [어댑터 패턴과 퍼사드 패턴 (이지훈)](https://github.com/KWSStudy/DesignPartterns/wiki/어댑터 패턴과 퍼사드 패턴)
 - [x] [템플릿 메소드 패턴 (박민규)](https://github.com/KWSStudy/DesignPartterns/wiki/템플릿 메소드 패턴)
-- [ ] [이터레이터와 컴포지트 패턴 (이돈일)](https://github.com/KWSStudy/DesignPartterns/wiki/이터레이터와 컴포지트 패턴)
+- [x] [이터레이터와 컴포지트 패턴 (이돈일)](https://github.com/KWSStudy/DesignPartterns/wiki/이터레이터와 컴포지트 패턴)
 - [ ] [스테이트 패턴 (노휘겸)](https://github.com/KWSStudy/DesignPartterns/wiki/스테이트 패턴)
 - [ ] [프록시 패턴(박민규)](https://github.com/KWSStudy/DesignPartterns/wiki/프록시 패턴)
 - [ ] [컴파운드 패턴(이돈일)](https://github.com/KWSStudy/DesignPartterns/wiki/컴파운드 패턴)
