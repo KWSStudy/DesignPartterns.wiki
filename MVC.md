@@ -23,4 +23,6 @@
 
 * 옵저버패턴(모델) - 모델에서는 옵저버 패턴을 써서 상태가 변경되었을 때 그 모델하고 연관된 객체들한테 연락을 한다. 옵저버 패턴을 사용하면 모델을 뷰 및 컨트롤러로부터 완전히 독립시킬 수 있다. 한 모델에서 서로 다른 뷰를 사용할 수도 있고, 심지어 여러 개의 뷰를 동시에 사용하는 것도 가능하다.
 
-
+![](https://github.com/KWSStudy/DesignPartterns/blob/master/images/observer.png?raw=true)
+![](https://github.com/KWSStudy/DesignPartterns/blob/master/images/strategy.png?raw=true)
+![](https://github.com/KWSStudy/DesignPartterns/blob/master/images/composite.png?raw=true)
