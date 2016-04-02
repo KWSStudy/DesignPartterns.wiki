@@ -11,4 +11,7 @@
 5. 뷰에서 모델한테 상태를 요청한다. 
 
 ### 패턴 안경을 끼고 MVC를 살펴보자
+
 ![](https://github.com/KWSStudy/DesignPartterns/blob/master/images/mvc2.png?raw=true)
+
+* 스트래티지패턴 :
