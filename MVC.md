@@ -1,0 +1,1 @@
+![](https://github.com/KWSStudy/DesignPartterns/blob/0678b828cb148776111851ab30fcaa4f100eb075/images/Composite-p571.JPG?raw=true)
