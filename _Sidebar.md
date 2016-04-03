@@ -16,7 +16,7 @@
 - [x] [프록시 패턴(박민규)](https://github.com/KWSStudy/DesignPartterns/wiki/프록시 패턴)
 - [x] [컴파운드 패턴(이돈일)](https://github.com/KWSStudy/DesignPartterns/wiki/컴파운드 패턴)
 - [x] [컴파운드 패턴-MVC(이돈일)](https://github.com/KWSStudy/DesignPartterns/wiki/MVC)
-- [ ] [나머지 패턴 (이지훈)](https://github.com/KWSStudy/DesignPartterns/wiki/나머지 패턴)
+- [x] [나머지 패턴 (이지훈)](https://github.com/KWSStudy/DesignPartterns/wiki/나머지 패턴)
 
 ---------------------------------
 
